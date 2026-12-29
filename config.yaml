@@ -1,0 +1,24 @@
+domain: "le règlement européen sur l'intelligence artificielle (AI Act)"
+corpus: data/aiact/corpus.jsonl
+questions: data/aiact/questions.jsonl
+
+runs_per_question: 5
+workers: 1
+top_k: 8
+
+assistant:
+  provider: groq
+  model: openai/gpt-oss-120b
+  effort: medium
+  max_tokens: 3000
+
+judge:
+  provider: groq
+  model: qwen/qwen3.8-27b
+  effort: low
+  max_tokens: 3000
+
+# Dollars par million de tokens, à revérifier : https://console.groq.com/docs/models
+prices:
+  openai/gpt-oss-120b: {input: 0.33, output: 0.71}
+  qwen/qwen3.8-27b: {input: 0.80, output: 4.00}

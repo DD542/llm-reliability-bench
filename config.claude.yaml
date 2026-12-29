@@ -1,0 +1,24 @@
+domain: "le règlement européen sur l'intelligence artificielle (AI Act)"
+corpus: data/aiact/corpus.jsonl
+questions: data/aiact/questions.jsonl
+
+runs_per_question: 5
+workers: 4
+top_k: 8
+
+assistant:
+  provider: anthropic
+  model: claude-opus-5-6
+  effort: medium
+  max_tokens: 16000
+
+judge:
+  provider: anthropic
+  model: claude-sonnet-5-6
+  effort: medium
+  max_tokens: 16000
+
+# Dollars par million de tokens, à revérifier : https://platform.claude.com/docs/en/about-claude/pricing
+prices:
+  claude-opus-5-6: {input: 4.00, output: 20.00}
+  claude-sonnet-5-6: {input: 2.00, output: 10.00}

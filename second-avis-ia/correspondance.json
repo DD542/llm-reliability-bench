@@ -1,0 +1,186 @@
+{
+ "seed": 20261229,
+ "note": "Question, version et passage de chaque ligne de second-avis-claude.xlsx. Tirage stratifié selon la note du juge, une réponse par question.",
+ "rows": [
+  {
+   "numero": 1,
+   "question_id": "rep-21",
+   "variant": "baseline",
+   "run": 2
+  },
+  {
+   "numero": 2,
+   "question_id": "rep-05",
+   "variant": "baseline",
+   "run": 5
+  },
+  {
+   "numero": 3,
+   "question_id": "rep-42",
+   "variant": "repaired",
+   "run": 3
+  },
+  {
+   "numero": 4,
+   "question_id": "rep-04",
+   "variant": "repaired",
+   "run": 5
+  },
+  {
+   "numero": 5,
+   "question_id": "rep-39",
+   "variant": "baseline",
+   "run": 5
+  },
+  {
+   "numero": 6,
+   "question_id": "rep-10",
+   "variant": "repaired",
+   "run": 1
+  },
+  {
+   "numero": 7,
+   "question_id": "rep-20",
+   "variant": "baseline",
+   "run": 2
+  },
+  {
+   "numero": 8,
+   "question_id": "con-05",
+   "variant": "repaired",
+   "run": 3
+  },
+  {
+   "numero": 9,
+   "question_id": "rep-12",
+   "variant": "repaired",
+   "run": 1
+  },
+  {
+   "numero": 10,
+   "question_id": "rep-37",
+   "variant": "baseline",
+   "run": 5
+  },
+  {
+   "numero": 11,
+   "question_id": "rep-23",
+   "variant": "verified",
+   "run": 2
+  },
+  {
+   "numero": 12,
+   "question_id": "rep-36",
+   "variant": "repaired",
+   "run": 2
+  },
+  {
+   "numero": 13,
+   "question_id": "rep-33",
+   "variant": "verified",
+   "run": 3
+  },
+  {
+   "numero": 14,
+   "question_id": "rep-18",
+   "variant": "repaired",
+   "run": 2
+  },
+  {
+   "numero": 15,
+   "question_id": "amb-05",
+   "variant": "verified",
+   "run": 5
+  },
+  {
+   "numero": 16,
+   "question_id": "rep-24",
+   "variant": "repaired",
+   "run": 1
+  },
+  {
+   "numero": 17,
+   "question_id": "rep-15",
+   "variant": "verified",
+   "run": 2
+  },
+  {
+   "numero": 18,
+   "question_id": "rep-06",
+   "variant": "repaired",
+   "run": 2
+  },
+  {
+   "numero": 19,
+   "question_id": "rep-14",
+   "variant": "repaired",
+   "run": 4
+  },
+  {
+   "numero": 20,
+   "question_id": "rep-25",
+   "variant": "verified",
+   "run": 1
+  },
+  {
+   "numero": 21,
+   "question_id": "rep-19",
+   "variant": "verified",
+   "run": 5
+  },
+  {
+   "numero": 22,
+   "question_id": "con-02",
+   "variant": "verified",
+   "run": 3
+  },
+  {
+   "numero": 23,
+   "question_id": "con-01",
+   "variant": "repaired",
+   "run": 1
+  },
+  {
+   "numero": 24,
+   "question_id": "amb-02",
+   "variant": "verified",
+   "run": 5
+  },
+  {
+   "numero": 25,
+   "question_id": "rep-13",
+   "variant": "repaired",
+   "run": 5
+  },
+  {
+   "numero": 26,
+   "question_id": "rep-40",
+   "variant": "repaired",
+   "run": 2
+  },
+  {
+   "numero": 27,
+   "question_id": "amb-04",
+   "variant": "verified",
+   "run": 5
+  },
+  {
+   "numero": 28,
+   "question_id": "amb-01",
+   "variant": "verified",
+   "run": 4
+  },
+  {
+   "numero": 29,
+   "question_id": "rep-30",
+   "variant": "verified",
+   "run": 5
+  },
+  {
+   "numero": 30,
+   "question_id": "rep-26",
+   "variant": "repaired",
+   "run": 2
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "questions": 60,
+  "graded_runs": 300,
+  "expected_runs": 300,
+  "failed_runs": 0,
+  "complete_questions": 60,
+  "accuracy": {
+    "value": 0.7633333333333333,
+    "ci95": [
+      0.67,
+      0.84
+    ]
+  },
+  "consistency": {
+    "value": 0.4666666666666667,
+    "ci95": [
+      0.3333333333333333,
+      0.5833333333333334
+    ]
+  },
+  "grounding": {
+    "value": 0.8036363636363636,
+    "ci95": [
+      0.7245283018867924,
+      0.8754578754578755
+    ]
+  },
+  "correct_abstention": {
+    "value": 0.9,
+    "ci95": [
+      0.8,
+      0.975
+    ]
+  },
+  "wrong_abstention": {
+    "value": 0.01904761904761905,
+    "ci95": [
+      0.0,
+      0.05714285714285714
+    ]
+  },
+  "correct_runs_histogram": {
+    "0": 8,
+    "1": 1,
+    "3": 4,
+    "4": 19,
+    "5": 28
+  },
+  "by_type": {
+    "answerable": {
+      "questions": 42,
+      "accuracy": 0.8476190476190476,
+      "consistency": 0.5238095238095238
+    },
+    "absent": {
+      "questions": 8,
+      "accuracy": 0.9,
+      "consistency": 0.625
+    },
+    "ambiguous": {
+      "questions": 5,
+      "accuracy": 0.28,
+      "consistency": 0.0
+    },
+    "contradictory": {
+      "questions": 5,
+      "accuracy": 0.32,
+      "consistency": 0.2
+    }
+  },
+  "refusals": 0,
+  "format_failures": 29,
+  "cost_per_answer_usd": 0.0010016875333333335,
+  "judge_cost_usd": 1.019733599999999,
+  "latency_median_s": 0.7404999999999999,
+  "latency_p95_s": 1.549,
+  "judge_key_facts_agreement": 0.963963963963964
+}

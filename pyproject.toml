@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-reliability-bench"
+version = "0.1.0"
+description = "Mesure si un assistant documentaire répond juste de façon constante, cite ses sources et sait dire « je ne sais pas »."
+readme = "README.md"
+authors = [{ name = "Dylan Menga" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.25,<3", "groq>=1.7,<2", "pydantic>=2.9,<3", "pyyaml>=6,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+reliability-bench = "reliability_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
